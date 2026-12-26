@@ -1,43 +1,86 @@
 {
-	"name": "xenon",
-	"description": "Build a full-stack web application with Next.js.",
-	"cloudflare": {
-		"label": "Next.js Framework Starter",
-		"products": [
-			"Workers"
-		],
-		"categories": [],
-		"preview_icon_url": "https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/05eee9e0-2c04-48fd-11bf-84e65f839000/public",
-		"preview_image_url": "https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/4e913a56-fd99-4372-0586-9f1364173100/preview",
-		"publish": true
-	},
-	"dependencies": {
-		"@opennextjs/cloudflare": "1.14.0",
-		"next": "16.0.7",
-		"react": "19.2.1",
-		"react-dom": "19.2.1"
-	},
-	"devDependencies": {
-		"@eslint/eslintrc": "3",
-		"@tailwindcss/postcss": "4.1.17",
-		"@types/node": "24.10.1",
-		"@types/react": "19.2.7",
-		"@types/react-dom": "19.2.3",
-		"eslint": "9.39.2",
-		"eslint-config-next": "16.0.7",
-		"tailwindcss": "4.1.17",
-		"typescript": "5.9.3",
-		"wrangler": "4.136.1"
-	},
-	"private": true,
-	"scripts": {
-		"build": "next build",
-		"cf-typegen": "wrangler types --env-interface CloudflareEnv env.d.ts",
-		"check": "npm run build && tsc",
-		"deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-		"dev": "next dev",
-		"lint": "next lint",
-		"preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-		"start": "next start"
-	}
+  "name": "nextjs-shopify",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "analyze": "BUNDLE_ANALYZE=both yarn build",
+    "find:unused": "next-unused",
+    "prettier": "prettier"
+  },
+  "prettier": {
+    "semi": false,
+    "singleQuote": true
+  },
+  "next-unused": {
+    "alias": {
+      "@lib/*": [
+        "lib/*"
+      ],
+      "@assets/*": [
+        "assets/*"
+      ],
+      "@config/*": [
+        "config/*"
+      ],
+      "@components/*": [
+        "components/*"
+      ],
+      "@utils/*": [
+        "utils/*"
+      ]
+    },
+    "debug": true,
+    "include": [
+      "components",
+      "lib",
+      "pages",
+      "sections"
+    ],
+    "exclude": [],
+    "entrypoints": [
+      "pages"
+    ]
+  },
+  "dependencies": {
+    "@builder.io/react": "^3.1.1",
+    "@builder.io/utils": "1.1.10",
+    "@builder.io/widgets": "1.2.24",
+    "@emotion/react": "^11.10.6",
+    "@netlify/plugin-nextjs": "4.30.4",
+    "@radix-ui/react-dialog": "^1.0.2",
+    "@reach/dialog": "^0.18.0",
+    "@reach/portal": "0.14.0",
+    "@theme-ui/components": "0.15.5",
+    "@theme-ui/match-media": "0.15.5",
+    "@theme-ui/preset-base": "0.15.5",
+    "@theme-ui/presets": "0.15.5",
+    "@types/shopify-buy": "2.10.3",
+    "@types/traverse": "0.6.32",
+    "cheerio": "1.0.0-rc.12",
+    "js-cookie": "3.0.1",
+    "next": "13.1.6",
+    "next-seo": "5.15.0",
+    "pure-react-carousel": "^1.30.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-spring": "^9.6.1",
+    "shopify-buy": "^2.16.1",
+    "theme-ui": "0.15.5",
+    "traverse": "0.6.7"
+  },
+  "devDependencies": {
+    "@next/bundle-analyzer": "13.1.6",
+    "@opennextjs/cloudflare": "^0.6.6",
+    "@types/js-cookie": "3.0.3",
+    "@types/node": "18.14.0",
+    "@types/react": "18.0.28",
+    "jest": "29.4.3",
+    "next-unused": "0.0.6",
+    "postcss-flexbugs-fixes": "5.0.2",
+    "prettier": "2.8.4",
+    "typescript": "4.9.5"
+  },
+  "license": "MIT"
 }
