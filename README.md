@@ -20,8 +20,10 @@ npm run dev
 npm run build
 ```
 
-The build writes the static site to `out/`. Deploy that directory to any static host. For the configured Cloudflare Pages project, run:
+The build writes the static site to `out/`. To deploy with Cloudflare Pages' Git integration, connect the repository and use these build settings:
 
-```sh
-npm run deploy
-```
+- Build command: `npm run build`
+- Build output directory: `out`
+- Node.js version: `22`
+
+Cloudflare Pages builds and publishes the output when changes are pushed. No custom deploy command or Cloudflare API token is needed in the project.
