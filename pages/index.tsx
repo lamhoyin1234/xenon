@@ -2,10 +2,6 @@ import Head from 'next/head'
 import Image from 'next/image'
 import styles from './index.module.css'
 
-export async function getStaticProps() {
-  return { props: { hideNavbar: true } }
-}
-
 export default function Home() {
   return (
     <div className={styles.site} id="top">
