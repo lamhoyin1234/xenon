@@ -10,10 +10,10 @@ export default function Home() {
   return (
     <div className={styles.site} id="top">
       <Head>
-        <title>ACME | Everyday outerwear</title>
+        <title>ACME | Outerwear for everyday life</title>
         <meta
           name="description"
-          content="Meet ACME, a clothing company focused on considered outerwear and everyday layers."
+          content="Meet ACME, a clothing company making considered outerwear and everyday layers for real life."
         />
       </Head>
 
@@ -23,9 +23,9 @@ export default function Home() {
         </a>
         <nav className={styles.nav} aria-label="Main navigation">
           <a href="#about">About</a>
-          <a href="#approach">Our approach</a>
+          <a href="#approach">Approach</a>
           <a className={styles.navCta} href="#collection">
-            The collection <span aria-hidden="true">↗</span>
+            What we make <span aria-hidden="true">↗</span>
           </a>
         </nav>
       </header>
@@ -33,17 +33,17 @@ export default function Home() {
       <main>
         <section className={styles.hero} aria-labelledby="hero-title">
           <div className={styles.heroCopy}>
-            <p className={styles.eyebrow}>A clothing company for real life</p>
-            <h1 id="hero-title">Ready for whatever the day brings.</h1>
+            <p className={styles.eyebrow}>Meet ACME / everyday outerwear</p>
+            <h1 id="hero-title">We make the layers life asks for.</h1>
             <p className={styles.heroIntro}>
-              ACME makes outerwear and everyday layers with practical details
-              and a clear point of view. Made to feel right, wherever you are
-              headed.
+              ACME is a clothing company focused on outerwear and everyday
+              layers. We bring practical details and considered design together,
+              so getting dressed feels simple wherever the day takes you.
             </p>
-            <a className={styles.primaryLink} href="#about">
-              Get to know us <span aria-hidden="true">↓</span>
+            <a className={styles.primaryLink} href="#approach">
+              How we think <span aria-hidden="true">↓</span>
             </a>
-            <p className={styles.heroNote}>Thoughtful by nature. Everyday by design.</p>
+            <p className={styles.heroNote}>Useful by nature. Considered in every detail.</p>
           </div>
           <div className={styles.heroVisual}>
             <div className={styles.imageFrame}>
@@ -62,7 +62,7 @@ export default function Home() {
         </section>
 
         <section className={styles.intro} id="about" aria-labelledby="about-title">
-          <p className={styles.eyebrow}>A little about us</p>
+          <p className={styles.eyebrow}>The company</p>
           <div className={styles.introContent}>
             <h2 id="about-title">Good clothes make room for life.</h2>
             <p>
@@ -107,14 +107,14 @@ export default function Home() {
           aria-labelledby="collection-title"
         >
           <div>
-            <p className={styles.eyebrow}>Meet ACME</p>
-            <h2 id="collection-title">A better layer for the in-between.</h2>
+            <p className={styles.eyebrow}>What we make</p>
+            <h2 id="collection-title">Everyday layers, with a little more thought.</h2>
             <p>
               From the first cool morning to the long way home, our outerwear
               is made to be part of the day, not the whole story.
             </p>
             <a className={styles.collectionLink} href="#top">
-              Back to the beginning <span aria-hidden="true">↑</span>
+              Meet the company <span aria-hidden="true">↑</span>
             </a>
           </div>
           <div className={styles.collectionImage}>
@@ -134,8 +134,8 @@ export default function Home() {
         <a className={styles.wordmark} href="#top">
           ACME<span className={styles.wordmarkDot}>.</span>
         </a>
-        <span>Everyday outerwear, considered.</span>
-        <a href="#about">A little about us ↑</a>
+        <span>Outerwear and everyday layers, made for real life.</span>
+        <a href="#about">The company ↑</a>
       </footer>
     </div>
   )
