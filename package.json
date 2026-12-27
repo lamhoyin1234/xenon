@@ -46,6 +46,9 @@
   "engines": {
     "node": "20.x"
   },
+  "overrides": {
+    "isolated-vm": "6.0.0"
+  },
   "dependencies": {
     "@builder.io/react": "^3.1.1",
     "@builder.io/utils": "1.1.10",
