@@ -1,137 +1,116 @@
 import Head from 'next/head'
-import Image from 'next/image'
-import styles from './index.module.css'
+import styles from './omterra.module.css'
 
 export default function Home() {
   return (
     <div className={styles.site} id="top">
       <Head>
-        <title>ACME | Outerwear for everyday life</title>
+        <title>Xenon | Business Process and Digital Solutions Consultancy</title>
         <meta
           name="description"
-          content="Meet ACME, a clothing company making considered outerwear and everyday layers for real life."
+          content="Xenon analyzes client workflows and creates custom IT solutions that improve accuracy and efficiency, reduce cost and time, enable digital transformation and provide dependable IT support."
         />
       </Head>
 
       <header className={styles.header}>
-        <a className={styles.wordmark} href="#top" aria-label="ACME home">
-          ACME<span className={styles.wordmarkDot}>.</span>
+        <a className={styles.wordmark} href="#top" aria-label="Xenon home">
+          xenon
         </a>
         <nav className={styles.nav} aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#approach">Approach</a>
-          <a className={styles.navCta} href="#collection">
-            What we make <span aria-hidden="true">↗</span>
-          </a>
+          <a href="/services">Solutions</a>
+          <a href="/about">About us</a>
+          <a href="/how-we-work">How we work</a>
+          <a href="/contact">Contact</a>
         </nav>
+        <button className={styles.mobileMenu} type="button" aria-label="Open menu">
+          ☰
+        </button>
       </header>
 
       <main>
-        <section className={styles.hero} aria-labelledby="hero-title">
-          <div className={styles.heroCopy}>
-            <p className={styles.eyebrow}>Meet ACME / everyday outerwear</p>
-            <h1 id="hero-title">We make the layers life asks for.</h1>
-            <p className={styles.heroIntro}>
-              ACME is a clothing company focused on outerwear and everyday
-              layers. We bring practical details and considered design together,
-              so getting dressed feels simple wherever the day takes you.
-            </p>
-            <a className={styles.primaryLink} href="#approach">
-              How we think <span aria-hidden="true">↓</span>
-            </a>
-            <p className={styles.heroNote}>Useful by nature. Considered in every detail.</p>
-          </div>
-          <div className={styles.heroVisual}>
-            <div className={styles.imageFrame}>
-              <Image
-                src="/jacket.png"
-                alt="ACME black quilted jacket"
-                fill
-                priority
-                sizes="(max-width: 760px) 100vw, 50vw"
-                className={styles.jacketImage}
-              />
-            </div>
-            <p className={styles.imageCaption}>An everyday layer, considered.</p>
-            <span className={styles.imageIndex}>01 / ACME OUTERWEAR</span>
-          </div>
+        <section className={styles.heroMedia} aria-label="Digital consultancy team collaborating">
+          <img
+            src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=2200&q=88"
+            alt="A consulting team working together around a table"
+          />
         </section>
 
-        <section className={styles.intro} id="about" aria-labelledby="about-title">
-          <p className={styles.eyebrow}>The company</p>
-          <div className={styles.introContent}>
-            <h2 id="about-title">Good clothes make room for life.</h2>
+        <section className={styles.hero} id="company" aria-labelledby="hero-title">
+          <h1 id="hero-title">
+            Better workflows. Smarter systems. <span>Measurable impact.</span>
+          </h1>
+          <div className={styles.heroIntro}>
             <p>
-              We believe what you wear should work as hard as your day does.
-              That is why we focus on useful layers, considered design, and the
-              small details that make getting dressed feel simple.
+              Xenon investigates how your business works, then designs and delivers
+              digital solutions that improve accuracy, efficiency and performance.
             </p>
-          </div>
-        </section>
-
-        <section
-          className={styles.approach}
-          id="approach"
-          aria-labelledby="approach-title"
-        >
-          <div className={styles.approachHeading}>
-            <p className={styles.eyebrow}>What guides us</p>
-            <h2 id="approach-title">A straightforward way of thinking.</h2>
-          </div>
-          <div className={styles.principles}>
-            <article className={styles.principle}>
-              <span className={styles.principleNumber}>01</span>
-              <h3>Purpose first</h3>
-              <p>Every detail should have a reason to be there.</p>
-            </article>
-            <article className={styles.principle}>
-              <span className={styles.principleNumber}>02</span>
-              <h3>Everyday in mind</h3>
-              <p>Pieces that feel at home in the rhythm of real life.</p>
-            </article>
-            <article className={styles.principle}>
-              <span className={styles.principleNumber}>03</span>
-              <h3>Keep it considered</h3>
-              <p>Clear choices, useful design, and nothing just for show.</p>
-            </article>
-          </div>
-        </section>
-
-        <section
-          className={styles.collection}
-          id="collection"
-          aria-labelledby="collection-title"
-        >
-          <div>
-            <p className={styles.eyebrow}>What we make</p>
-            <h2 id="collection-title">Everyday layers, with a little more thought.</h2>
-            <p>
-              From the first cool morning to the long way home, our outerwear
-              is made to be part of the day, not the whole story.
-            </p>
-            <a className={styles.collectionLink} href="#top">
-              Meet the company <span aria-hidden="true">↑</span>
+            <a className={styles.primaryLink} href="/services">
+              Explore our solutions
             </a>
           </div>
-          <div className={styles.collectionImage}>
-            <Image
-              src="/jacket.png"
-              alt="The ACME everyday quilted jacket"
-              fill
-              sizes="(max-width: 760px) 100vw, 45vw"
-              className={styles.jacketImage}
-            />
-            <span className={styles.collectionLabel}>ACME / OUTERWEAR</span>
+        </section>
+
+        <section className={styles.products} id="services" aria-labelledby="products-title">
+          <div className={styles.sectionHeading}>
+            <h2 id="products-title">
+              Digital solutions built around how your business works
+            </h2>
+            <p>
+              We combine process analysis, digital strategy and reliable technical support
+              to remove operational friction and build lasting value.
+            </p>
+          </div>
+
+          <div className={styles.productGrid}>
+            <article className={styles.productCard}>
+              <div className={styles.productImage}>
+                <img
+                  src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=85"
+                  alt="Business process analysis using charts and documents"
+                />
+              </div>
+              <h3><a href="/services/workflow-analysis">Workflow analysis and custom IT solutions</a></h3>
+            </article>
+            <article className={styles.productCard}>
+              <div className={styles.productImage}>
+                <img
+                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=85"
+                  alt="Team planning a digital transformation program"
+                />
+              </div>
+              <h3><a href="/services/digital-transformation">Digital transformation strategy</a></h3>
+            </article>
+            <article className={styles.productCard}>
+              <div className={styles.productImage}>
+                <img
+                  src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=85"
+                  alt="Modern IT infrastructure and support systems"
+                />
+              </div>
+              <h3><a href="/services/it-support">IT support and managed services</a></h3>
+            </article>
+          </div>
+        </section>
+
+        <section className={styles.transition} id="impact" aria-labelledby="impact-title">
+          <div className={styles.transitionImage} aria-label="Digital systems analysis" />
+          <div className={styles.transitionCopy}>
+            <h2 id="impact-title">A practical route from process to progress</h2>
+            <p>
+              We identify bottlenecks, map opportunities and create tailored systems that
+              reduce costs and turnaround time while improving accuracy and efficiency.
+            </p>
+            <a className={styles.secondaryLink} href="/contact">Start a conversation</a>
           </div>
         </section>
       </main>
 
-      <footer className={styles.footer}>
-        <a className={styles.wordmark} href="#top">
-          ACME<span className={styles.wordmarkDot}>.</span>
+      <footer className={styles.footer} id="careers">
+        <a className={styles.wordmark} href="#top" aria-label="Xenon home">
+          xenon
         </a>
-        <span>Outerwear and everyday layers, made for real life.</span>
-        <a href="#about">The company ↑</a>
+        <span>Business process insights, digital solutions and dependable IT support.</span>
+        <a href="/contact">Contact Xenon</a>
       </footer>
     </div>
   )

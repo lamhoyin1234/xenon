@@ -1,0 +1,6 @@
+import Head from 'next/head'
+import styles from '../omterra.module.css'
+
+export default function WorkflowAnalysis() {
+ return <div className={styles.site}><Head><title>Workflow Analysis | Xenon</title></Head><header className={styles.header}><a className={styles.wordmark} href="/">xenon</a><nav className={styles.nav}><a href="/services">Solutions</a><a href="/about">About us</a><a href="/how-we-work">How we work</a><a href="/contact">Contact</a></nav></header><main><section className={styles.subpageHero}><p className={styles.subpageEyebrow}>Custom IT solutions</p><h1>Workflow analysis that reveals where change matters</h1></section><section className={styles.subpageContent}><article><p>01</p><h2>Map the process</h2><p>Document tasks, responsibilities, systems and handoffs.</p></article><article><p>02</p><h2>Remove friction</h2><p>Replace manual work and disconnected tools with tailored solutions.</p></article><article><p>03</p><h2>Improve outcomes</h2><p>Measure accuracy, speed, cost and team productivity.</p></article></section></main><footer className={styles.footer}><a className={styles.wordmark} href="/">xenon</a><span>Business process insights, digital solutions and dependable IT support.</span><a href="/contact">Contact Xenon</a></footer></div>
+}
