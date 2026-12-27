@@ -75,7 +75,7 @@ const InnerLayout: React.FC<{
   const { acceptedCookies, onAcceptCookies } = useAcceptCookies()
   return (
     <ThemeProvider theme={theme}>
-      <Navbar />
+      {!pageProps.hideNavbar && <Navbar />}
       <div
         sx={{
           margin: `0 auto`,
