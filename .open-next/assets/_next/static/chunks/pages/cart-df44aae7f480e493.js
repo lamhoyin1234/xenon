@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[190],{1742:function(n,u,_){(window.__NEXT_P=window.__NEXT_P||[]).push(["/cart",function(){return _(5099)}])},5099:function(n,u,_){"use strict";_.r(u);var t=_(5893),c=_(6731);u.default=()=>(0,t.jsx)(c.Y,{})}},function(n){n.O(0,[888,774,179],function(){return n(n.s=1742)}),_N_E=n.O()}]);
