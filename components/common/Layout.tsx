@@ -42,6 +42,7 @@ const Layout: React.FC<{ pageProps: any; children: React.ReactNode }> = ({
               <InnerLayout
                 themeName={data?.theme || 'base'}
                 colorOverrides={colorOverrides}
+                hideNavbar={pageProps.hideNavbar}
               >
                 {children}
               </InnerLayout>
@@ -56,6 +57,7 @@ const Layout: React.FC<{ pageProps: any; children: React.ReactNode }> = ({
 const InnerLayout: React.FC<{
   themeName: string
   children: React.ReactNode
+  hideNavbar?: boolean
   colorOverrides?: {
     text?: string
     background?: string
@@ -63,7 +65,7 @@ const InnerLayout: React.FC<{
     secondary?: string
     muted?: string
   }
-}> = ({ themeName, children, colorOverrides }) => {
+}> = ({ themeName, children, colorOverrides, hideNavbar }) => {
   const theme = {
     ...themesMap[themeName],
     colors: {
@@ -75,7 +77,7 @@ const InnerLayout: React.FC<{
   const { acceptedCookies, onAcceptCookies } = useAcceptCookies()
   return (
     <ThemeProvider theme={theme}>
-      {!pageProps.hideNavbar && <Navbar />}
+      {!hideNavbar && <Navbar />}
       <div
         sx={{
           margin: `0 auto`,
