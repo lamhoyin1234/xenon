@@ -20,4 +20,8 @@ npm run dev
 npm run build
 ```
 
-Deploy the generated `out/` directory to any static web host.
+The build writes the static site to `out/`. Deploy that directory to any static host. For the configured Cloudflare Pages project, run:
+
+```sh
+npm run deploy
+```
