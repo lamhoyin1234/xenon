@@ -20,10 +20,10 @@ npm run dev
 npm run build
 ```
 
-The build writes the static site to `out/`. This repository is configured for a Cloudflare Pages project named `xenon`. In the Cloudflare build settings, use:
+The build writes the static site to `out/`. Connect the repository to Cloudflare Pages and use these build settings:
 
 - Build command: `npm run build`
-- Deploy command: `npm run deploy`
+- Build output directory: `out`
 - Node.js version: `22`
 
-The deploy command uploads `out/` to Cloudflare Pages with Wrangler. Configure `CLOUDFLARE_API_TOKEN` as a secret in the Cloudflare build environment with Cloudflare Pages edit permission for the account containing the `xenon` project. Never commit the token to this repository.
+Cloudflare Pages publishes the generated static files after each successful build. Do not configure a custom deploy command or Cloudflare API token for this project.

@@ -4,8 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "deploy": "npx --yes wrangler@4 pages deploy out --project-name=xenon"
+    "build": "next build"
   },
   "engines": {
     "node": "22.x"
