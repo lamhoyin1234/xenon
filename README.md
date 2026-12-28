@@ -20,10 +20,10 @@ npm run dev
 npm run build
 ```
 
-The build writes the static site to `out/`. To deploy with Cloudflare Pages' Git integration, connect the repository and use these build settings:
+The build writes the static site to `out/`. This repository is configured for a Cloudflare Pages project named `xenon`. Connect the repository to Cloudflare Pages and use these build settings:
 
 - Build command: `npm run build`
 - Build output directory: `out`
 - Node.js version: `22`
 
-Cloudflare Pages builds and publishes the output when changes are pushed. No custom deploy command or Cloudflare API token is needed in the project.
+Cloudflare Pages builds and publishes the output when changes are pushed. Do not configure a custom deploy command; deployment is handled by Pages. If Cloudflare still runs `npm run deploy`, remove that command from the Cloudflare dashboard. No Cloudflare API token is needed in this repository.
