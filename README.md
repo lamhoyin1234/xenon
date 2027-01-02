@@ -22,10 +22,10 @@ npm run build
 
 The build writes the static site to `out/`. `wrangler.toml` declares `out/` as the Cloudflare Pages output directory so Cloudflare deploys the same static export produced locally.
 
-Connect the repository to Cloudflare Pages and use these build settings:
+Connect the repository to Cloudflare and use these build settings:
 
-- Build command: `npm run build`
-- Build output directory: `out`
+- Build command: none
+- Deploy command: `npm run deploy`
 - Node.js version: `22`
 
-Use the **Next.js static export** / **Static HTML Export** deployment mode. Do not use the Next.js OpenNext/Workers adapter or point the deployment at `.open-next/`; this project does not need a server runtime. Cloudflare Pages publishes the generated static files after each successful build. Do not configure a custom deploy command or Cloudflare API token.
+The deploy script builds the Next.js static export and publishes `out/` to the Cloudflare Pages project `xenon-company-site` using Wrangler. Ensure that project exists in the Cloudflare account connected to the build environment and that Wrangler has deployment credentials. Do not use the Next.js OpenNext/Workers adapter or point deployment at `.open-next/`; this project does not need a server runtime.
