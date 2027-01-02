@@ -1,6 +1,23 @@
 import Head from 'next/head'
 import styles from '../omterra.module.css'
+import { useI18n } from '../../lib/i18n'
+import { SiteFooter, SiteHeader } from '../../components/common/SiteChrome'
 
 export default function DigitalTransformation() {
- return <div className={styles.site}><Head><title>Digital Transformation | Xenon</title></Head><header className={styles.header}><a className={styles.wordmark} href="/">xenon</a><nav className={styles.nav}><a href="/services">Solutions</a><a href="/about">About us</a><a href="/how-we-work">How we work</a><a href="/contact">Contact</a></nav></header><main><section className={styles.subpageHero}><p className={styles.subpageEyebrow}>Digital transformation</p><h1>Modernize systems without disrupting operations</h1></section><section className={styles.subpageContent}><article><p>01</p><h2>Digital strategy</h2><p>Align technology priorities with business goals.</p></article><article><p>02</p><h2>Connected systems</h2><p>Integrate data, applications and operational workflows.</p></article><article><p>03</p><h2>Change delivery</h2><p>Introduce new tools through practical adoption and support.</p></article></section></main><footer className={styles.footer}><a className={styles.wordmark} href="/">xenon</a><span>Business process insights, digital solutions and dependable IT support.</span><a href="/contact">Contact Xenon</a></footer></div>
+	const { t } = useI18n()
+	return (
+		<div className={styles.site}>
+			<Head><title>{t('transformationPageTitle')}</title></Head>
+			<SiteHeader />
+			<main>
+				<section className={styles.subpageHero}><p className={styles.subpageEyebrow}>{t('transformationEyebrow')}</p><h1>{t('transformationHero')}</h1></section>
+				<section className={styles.subpageContent}>
+					<article><p>01</p><h2>{t('digitalStrategy')}</h2><p>{t('digitalStrategyText')}</p></article>
+					<article><p>02</p><h2>{t('connectedSystems')}</h2><p>{t('connectedSystemsText')}</p></article>
+					<article><p>03</p><h2>{t('changeDelivery')}</h2><p>{t('changeDeliveryText')}</p></article>
+				</section>
+			</main>
+			<SiteFooter contactLink />
+		</div>
+	)
 }
