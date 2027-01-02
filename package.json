@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "deploy": "npx --yes wrangler pages deploy out --project-name xenon-company-site"
+    "deploy": "npx wrangler deploy"
   },
   "engines": {
     "node": "22.x"

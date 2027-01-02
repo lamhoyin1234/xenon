@@ -1,3 +1,5 @@
 name = "xenon-company-site"
 compatibility_date = "2026-12-30"
-pages_build_output_dir = "./out"
+
+[assets]
+directory = "./out"
